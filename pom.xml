@@ -6,7 +6,7 @@
 
     <groupId>br.com.urnacidade</groupId>
     <artifactId>urna-cidade</artifactId>
-    <version>3.0</version>
+    <version>av3</version>
     <name>Urna Cidadã</name>
 
     <properties>

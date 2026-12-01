@@ -1,4 +1,4 @@
-# Arquitetura — Urna Cidadã 3.0
+# Arquitetura — Urna Cidadã
 
 Três camadas: **modelo** (regras), **dados** (Firestore ou memória) e **ui** (Swing).
 A interface só conhece a classe abstrata `RepositorioUrna`; trocar o banco não muda nenhuma tela.

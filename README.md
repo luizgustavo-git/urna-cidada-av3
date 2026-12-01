@@ -1,4 +1,4 @@
-# Urna Cidadã 3.0
+# Urna Cidadã
 
 ## Simulação Educativa do Voto Eletrônico e Combate à Desinformação em Ano Eleitoral
 
@@ -22,7 +22,7 @@ Simulador de urna eletrônica em **Java Swing** com persistência em nuvem no **
 9. [Estrutura do projeto](#9-estrutura-do-projeto)
 10. [Testes](#10-testes)
 11. [Objetivos de Desenvolvimento Sustentável (ODS)](#11-objetivos-de-desenvolvimento-sustentável-ods)
-12. [Evolução da versão 1.0 para a 3.0](#12-evolução-da-versão-10-para-a-30)
+12. [Evolução em relação à versão anterior](#12-evolução-em-relação-à-versão-anterior)
 13. [Documentação](#13-documentação)
 14. [Limitações](#14-limitações)
 
@@ -73,7 +73,7 @@ A proposta une **ensino, pesquisa e extensão**:
 
 | # | Objetivo específico | Meta | Situação |
 |---|---|---|---|
-| 1 | Desenvolver, em Java com Swing, um simulador de urna com votação sequencial para dois cargos e persistência no Firestore | Protótipo funcional, testado e documentado no GitHub (Desafio 1) | Concluído: versão 3.0 neste repositório |
+| 1 | Desenvolver, em Java com Swing, um simulador de urna com votação sequencial para dois cargos e persistência no Firestore | Protótipo funcional, testado e documentado no GitHub (Desafio 1) | Concluído: protótipo publicado neste repositório |
 | 2 | Aplicar encapsulamento, herança, polimorfismo e abstração na arquitetura | Código organizado em classes e pacotes coerentes com POO | Concluído: ver seções 8 e 9 |
 | 3 | Elaborar material educativo sobre fake news e deepfakes em linguagem acessível ao adolescente | Ao menos um material de apoio (cartilha, vídeo ou apresentação) | Concluído: aba **Educação e Cidadania** dentro do próprio simulador, com quiz |
 | 4 | Realizar oficina presencial em escola parceira com uso do simulador e roda de conversa | Ao menos uma oficina por turma | Simulador preparado para a oficina: modo mesário, apuração ao vivo, zerar apuração e modo demonstração sem internet |
@@ -166,7 +166,7 @@ A chave do Firebase **nunca** deve ir para o GitHub. O `.gitignore` bloqueia a p
 - Os votos de um eleitor e o registro da sessão são gravados num **lote atômico** (`WriteBatch`): tudo ou nada.
 - A apuração usa **snapshot listeners**: o Firestore avisa o programa a cada mudança, sem consultas repetidas (economiza a cota gratuita).
 - O voto **não guarda nenhum dado do eleitor** (voto secreto).
-- As coleções são compatíveis com a versão 1.0: nada é migrado nem apagado automaticamente.
+- As coleções são compatíveis com a versão anterior: nada é migrado nem apagado automaticamente.
 
 ## 8. Programação Orientada a Objetos
 
@@ -196,7 +196,7 @@ Diagrama de classes e diagrama de estados da urna: [`docs/ARQUITETURA.md`](docs/
 ## 9. Estrutura do projeto
 
 ```
-urna-cidada-3.0/
+urna-cidada-av3/
 ├── src/main/java/br/com/urnacidade/
 │   ├── Main.java                  conexão com o Firebase e escolha de modo
 │   ├── Pastas.java                localiza as pastas fotos, sons e credenciais
@@ -215,7 +215,7 @@ urna-cidada-3.0/
 ├── fotos/                         retratos ilustrados dos candidatos fictícios
 ├── sons/                          sons personalizados (opcional)
 ├── credenciais/                   chave do Firebase (não versionada)
-├── historico/versao-1.0/          código e README da primeira versão
+├── historico/versao-anterior/     código e README da versão anterior
 ├── executar.bat · executar-demo.bat · compilar.bat
 └── pom.xml
 ```
@@ -238,9 +238,9 @@ urna-cidada-3.0/
 
 - **Meta 4.7** – conhecimentos para a cidadania: a oficina leva à escola conteúdo prático sobre processo eleitoral e alfabetização midiática, aproximando a universidade da educação básica.
 
-## 12. Evolução da versão 1.0 para a 3.0
+## 12. Evolução em relação à versão anterior
 
-| Aspecto | Versão 1.0 | Versão 3.0 |
+| Aspecto | Versão anterior | Versão atual |
 |---|---|---|
 | Interface | Janela Swing simples | Interface moderna em Swing: urna com teclas físicas, visor fiel à urna real, abas e apuração ao vivo |
 | Organização | Um pacote único | Pacotes `modelo`, `dados`, `ui`, `testes` |
@@ -251,14 +251,14 @@ urna-cidada-3.0/
 | Sem internet | Não abria | Modo demonstração |
 | Testes | Classes de teste manuais | `TesteRegras` com 25 verificações automáticas |
 
-O código e o README da versão 1.0 estão preservados em [`historico/versao-1.0/`](historico/versao-1.0/).
+O código e o README da versão anterior estão preservados em [`historico/versao-anterior/`](historico/versao-anterior/).
 
 ## 13. Documentação
 
-- [`docs/ARQUITETURA.md`](docs/ARQUITETURA.md) – diagrama de classes e de estados da versão 3.0
+- [`docs/ARQUITETURA.md`](docs/ARQUITETURA.md) – diagrama de classes e de estados da versão atual
 - [`docs/Urna Cidada Documentacao Tecnica.docx`](docs/Urna%20Cidada%20Documentacao%20Tecnica.docx) – documentação técnica
 - [`docs/diagrama_casos_de_uso_urna_cidada.svg`](docs/diagrama_casos_de_uso_urna_cidada.svg) – casos de uso
-- [`docs/diagrama_classes_urna_cidada.svg`](docs/diagrama_classes_urna_cidada.svg) – diagrama de classes (versão 1.0)
+- [`docs/diagrama_classes_urna_cidada.svg`](docs/diagrama_classes_urna_cidada.svg) – diagrama de classes (versão anterior)
 - [`docs/modelagem_nosql_urna_cidada.svg`](docs/modelagem_nosql_urna_cidada.svg) – modelagem NoSQL
 - [`docs/evidencias/`](docs/evidencias/) – evidências do banco de dados Firebase
 
