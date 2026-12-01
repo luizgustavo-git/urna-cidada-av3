@@ -1,0 +1,12 @@
+Retratos ilustrados (personagens fictícios) já prontos para os candidatos do banco:
+  deputado_1234, deputado_2345, deputado_3456, presidente_15, presidente_27, presidente_40
+  + extra_feminino.jpg e extra_masculino.jpg de reserva (renomeie para trocar).
+
+Na urna: Administração > "Salvar fotos da pasta no banco" grava todos no Firestore.
+
+Fotos opcionais dos candidatos (alternativa ao botão "Escolher imagem" da Administração).
+
+Nomeie pelo número do candidato:  1234.jpg  ou  deputado_1234.jpg  /  15.png  ou  presidente_15.png
+
+A forma recomendada é a Administração > editar candidato > Escolher imagem:
+assim a foto fica salva no Firestore e aparece em qualquer computador.

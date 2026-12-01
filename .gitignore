@@ -1,0 +1,22 @@
+# Arquivos compilados
+target/
+*.class
+
+# Configuracoes do VS Code
+.vscode/
+
+# Credenciais do Firebase (NUNCA enviar para o GitHub)
+credenciais/*
+!credenciais/LEIA-ME.txt
+credentials/
+*.json
+.env
+.env.*
+
+# Arquivos temporarios
+*.log
+*.tmp
+
+# Configuracoes do sistema
+.DS_Store
+Thumbs.db

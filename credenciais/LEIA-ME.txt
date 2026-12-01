@@ -1,0 +1,4 @@
+Coloque aqui o arquivo .json da conta de serviço do Firebase
+(Console do Firebase > Configurações do projeto > Contas de serviço > Gerar nova chave privada).
+
+O programa encontra o arquivo sozinho. Esta pasta está no .gitignore: a chave NÃO vai para o GitHub.

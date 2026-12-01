@@ -1,0 +1,228 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2584" height="1503" viewBox="0 0 2584 1503" font-family="Arial, Liberation Sans, Helvetica, sans-serif">
+<rect width="2584" height="1503" fill="#fff"/>
+<text x="1292.0" y="50.0" font-size="24" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">DIAGRAMA DE CLASSES UML — URNA CIDADÃ</text>
+<text x="1292.0" y="76.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#000">Simulação Educativa do Voto Eletrônico e Combate à Desinformação em Ano Eleitoral · UNIJORGE · Ciência da Computação · Programação Orientada a Objetos</text>
+<polyline points="235.5,480.0 235.5,450.0 475.0,450.0 475.0,435.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<polygon points="475.0,419.0 484.0,435.0 466.0,435.0" fill="#fff" stroke="#000" stroke-width="1.3"/>
+<polyline points="714.5,480.0 714.5,450.0 475.0,450.0 475.0,435.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<polygon points="475.0,419.0 484.0,435.0 466.0,435.0" fill="#fff" stroke="#000" stroke-width="1.3"/>
+<polyline points="1267.0,648.0 1267.0,614.0 1492.0,614.0 1492.0,594.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<polygon points="1492.0,578.0 1501.0,594.0 1483.0,594.0" fill="#fff" stroke="#000" stroke-width="1.3"/>
+<polyline points="1736.0,648.0 1736.0,614.0 1492.0,614.0 1492.0,594.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<polygon points="1492.0,578.0 1501.0,594.0 1483.0,594.0" fill="#fff" stroke="#000" stroke-width="1.3"/>
+<polyline points="140.0,246.0 140.0,480.0" fill="none" stroke="#000" stroke-width="1.2" stroke-dasharray="7,5"/>
+<polyline points="134.0,468.0 140.0,480.0 146.0,468.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="148.0" y="286.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">«use»</text>
+<polyline points="277.0,224.0 759.5,224.0 759.5,480.0" fill="none" stroke="#000" stroke-width="1.2" stroke-dasharray="7,5"/>
+<polyline points="753.5,468.0 759.5,480.0 765.5,468.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="291.0" y="218.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">«use»</text>
+<polyline points="277.0,194.0 2353.5,194.0 2353.5,660.0" fill="none" stroke="#000" stroke-width="1.2" stroke-dasharray="7,5"/>
+<polyline points="2347.5,648.0 2353.5,660.0 2359.5,648.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="291.0" y="188.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">«use»</text>
+<polyline points="80.0,510.0 40.0,510.0 40.0,112.0 2445.5,112.0 2445.5,660.0" fill="none" stroke="#000" stroke-width="1.2" stroke-dasharray="7,5"/>
+<polyline points="2439.5,648.0 2445.5,660.0 2451.5,648.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="52.0" y="106.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">«use»</text>
+<polyline points="829.5,480.0 829.5,296.0 2261.6,296.0 2261.6,660.0" fill="none" stroke="#000" stroke-width="1.2" stroke-dasharray="7,5"/>
+<polyline points="2255.6,648.0 2261.6,660.0 2267.6,648.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="839.5" y="290.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">«use»</text>
+<polyline points="868.0,510.0 1278.0,510.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<polyline points="1266.0,516.0 1278.0,510.0 1266.0,504.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="1260.0" y="503.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="end" fill="#000">-candidatoAtual</text>
+<text x="1260.0" y="527.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="end" fill="#000">0..1</text>
+<polyline points="868.0,960.0 1068.0,960.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<polyline points="1056.0,966.0 1068.0,960.0 1056.0,954.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="1050.0" y="953.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="end" fill="#000">-votacao</text>
+<text x="1050.0" y="977.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="end" fill="#000">1</text>
+<polyline points="1310.0,984.0 1500.0,984.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<polyline points="1488.0,990.0 1500.0,984.0 1488.0,978.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="1482.0" y="977.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="end" fill="#000">-votos</text>
+<text x="1482.0" y="1001.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="end" fill="#000">0..2</text>
+<text x="1405.0" y="1028.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#000">{finalizada: exatamente 2}</text>
+<polyline points="738.0,998.0 738.0,1369.5 1137.0,1369.5" fill="none" stroke="#000" stroke-width="1.2" stroke-dasharray="7,5"/>
+<polyline points="1125.0,1375.5 1137.0,1369.5 1125.0,1363.5" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="1123.0" y="1363.5" font-size="12" font-weight="normal" font-style="normal" text-anchor="end" fill="#000">«use»</text>
+<polyline points="808.0,998.0 808.0,1266.0 1570.0,1266.0 1570.0,1172.0" fill="none" stroke="#000" stroke-width="1.2" stroke-dasharray="7,5"/>
+<polyline points="1576.0,1184.0 1570.0,1172.0 1564.0,1184.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="818.0" y="1260.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">«create»</text>
+<polyline points="1650.0,1172.0 1650.0,1369.5 1241.0,1369.5" fill="none" stroke="#000" stroke-width="1.2" stroke-dasharray="7,5"/>
+<polyline points="1253.0,1363.5 1241.0,1369.5 1253.0,1375.5" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="1255.0" y="1363.5" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">«use»</text>
+<polyline points="150.5,870.0 150.5,954.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<circle cx="150.5" cy="862.0" r="8" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<line x1="142.5" y1="862.0" x2="158.5" y2="862.0" stroke="#000" stroke-width="1.2"/>
+<line x1="150.5" y1="854.0" x2="150.5" y2="870.0" stroke="#000" stroke-width="1.2"/>
+<polyline points="320.5,854.0 320.5,954.0" fill="none" stroke="#000" stroke-width="1.2" stroke-dasharray="7,5"/>
+<polyline points="314.5,942.0 320.5,954.0 326.5,942.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="328.5" y="908.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">«use»</text>
+<polyline points="2144.5,660.0 2144.5,460.0 1706.0,460.0" fill="none" stroke="#000" stroke-width="1.2" stroke-dasharray="7,5"/>
+<polyline points="1718.0,454.0 1706.0,460.0 1718.0,466.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="1720.0" y="454.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">«use»</text>
+<polyline points="2086.0,720.0 1916.0,720.0" fill="none" stroke="#000" stroke-width="1.2" stroke-dasharray="7,5"/>
+<polyline points="1928.0,714.0 1916.0,720.0 1928.0,726.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="2001.0" y="714.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#000">«instantiate»</text>
+<polyline points="2169.6,818.0 2169.6,852.0 1267.0,852.0 1267.0,824.0" fill="none" stroke="#000" stroke-width="1.2" stroke-dasharray="7,5"/>
+<polyline points="1273.0,836.0 1267.0,824.0 1261.0,836.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="1279.0" y="846.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">«instantiate»</text>
+<polyline points="2274.1,818.0 2274.1,886.0 1229.0,886.0 1229.0,924.0" fill="none" stroke="#000" stroke-width="1.2" stroke-dasharray="7,5"/>
+<polyline points="1223.0,912.0 1229.0,924.0 1235.0,912.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="1239.0" y="904.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">«use»</text>
+<polyline points="2378.6,818.0 2378.6,1074.0 1881.0,1074.0" fill="none" stroke="#000" stroke-width="1.2" stroke-dasharray="7,5"/>
+<polyline points="1893.0,1068.0 1881.0,1074.0 1893.0,1080.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="1895.0" y="1068.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">«use»</text>
+<rect x="100.0" y="178.0" width="177" height="68" fill="#fff" stroke="#000" stroke-width="1.3"/>
+<text x="188.5" y="201.0" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">Main</text>
+<line x1="100.0" y1="204.0" x2="277.0" y2="204.0" stroke="#000" stroke-width="1.3"/>
+<line x1="100.0" y1="216.0" x2="277.0" y2="216.0" stroke="#000" stroke-width="1.3"/>
+<text x="110.0" y="235.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000" text-decoration="underline">+ main(args: String[]): void</text>
+<rect x="428.0" y="378.0" width="94" height="41" fill="#fff" stroke="#000" stroke-width="1.3"/>
+<text x="475.0" y="401.0" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">JFrame</text>
+<text x="475.0" y="416.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#000">(javax.swing)</text>
+<rect x="561.0" y="480.0" width="307" height="518" fill="#fff" stroke="#000" stroke-width="1.3"/>
+<text x="714.5" y="503.0" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">TelaUrna</text>
+<line x1="561.0" y1="506.0" x2="868.0" y2="506.0" stroke="#000" stroke-width="1.3"/>
+<text x="571.0" y="525.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- votacao: Votacao</text>
+<text x="571.0" y="543.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- votoBranco: boolean</text>
+<text x="571.0" y="561.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- consultando: boolean</text>
+<text x="571.0" y="579.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- salvando: boolean</text>
+<text x="571.0" y="597.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- candidatoAtual: Candidato</text>
+<text x="571.0" y="615.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- campoNumero: JTextField</text>
+<text x="571.0" y="633.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- lblCargo: JLabel</text>
+<text x="571.0" y="651.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- lblMensagem: JLabel</text>
+<text x="571.0" y="669.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- lblNome: JLabel</text>
+<text x="571.0" y="687.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- lblPartido: JLabel</text>
+<text x="571.0" y="705.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- botaoBranco: JButton</text>
+<text x="571.0" y="723.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- botaoCorrige: JButton</text>
+<text x="571.0" y="741.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- botaoConfirma: JButton</text>
+<text x="571.0" y="759.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- cargoAtual: String</text>
+<text x="571.0" y="777.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- numeroDigitado: String</text>
+<text x="571.0" y="795.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- versaoConsulta: int</text>
+<line x1="561.0" y1="806.0" x2="868.0" y2="806.0" stroke="#000" stroke-width="1.3"/>
+<text x="571.0" y="825.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">+ TelaUrna()</text>
+<text x="571.0" y="843.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- criarVisor(): void</text>
+<text x="571.0" y="861.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- criarTeclado(): void</text>
+<text x="571.0" y="879.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- configurarAcao(botao: JButton, cor: Color): void</text>
+<text x="571.0" y="897.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- digitarNumero(numero: String): void</text>
+<text x="571.0" y="915.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- consultarCandidato(): void</text>
+<text x="571.0" y="933.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- votarBranco(): void</text>
+<text x="571.0" y="951.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- corrigir(): void</text>
+<text x="571.0" y="969.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- atualizarBotoes(): void</text>
+<text x="571.0" y="987.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- confirmar(): void</text>
+<rect x="80.0" y="480.0" width="311" height="374" fill="#fff" stroke="#000" stroke-width="1.3"/>
+<text x="235.5" y="503.0" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">TelaResultado</text>
+<line x1="80.0" y1="506.0" x2="391.0" y2="506.0" stroke="#000" stroke-width="1.3"/>
+<text x="90.0" y="525.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- lblCargo: JLabel</text>
+<text x="90.0" y="543.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- lblValidos: JLabel</text>
+<text x="90.0" y="561.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- lblBrancos: JLabel</text>
+<text x="90.0" y="579.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- lblNulos: JLabel</text>
+<text x="90.0" y="597.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- lblTotal: JLabel</text>
+<text x="90.0" y="615.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- lblMensagem: JLabel</text>
+<text x="90.0" y="633.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- tabelaCandidatos: JTable</text>
+<text x="90.0" y="651.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- modeloTabela: DefaultTableModel</text>
+<text x="90.0" y="669.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- btnDeputado: JButton</text>
+<text x="90.0" y="687.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- btnPresidente: JButton</text>
+<text x="90.0" y="705.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- azulEscuro: Color</text>
+<text x="90.0" y="723.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- azul: Color</text>
+<text x="90.0" y="741.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- verde: Color</text>
+<line x1="80.0" y1="752.0" x2="391.0" y2="752.0" stroke="#000" stroke-width="1.3"/>
+<text x="90.0" y="771.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">+ TelaResultado()</text>
+<text x="90.0" y="789.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- criarInterface(): void</text>
+<text x="90.0" y="807.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- configurarBotao(botao: JButton, cor: Color): void</text>
+<text x="90.0" y="825.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- criarCartao(titulo: String, valor: JLabel): JPanel</text>
+<text x="90.0" y="843.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- mostrarResultados(cargo: String): void</text>
+<rect x="100.5" y="954.0" width="270" height="137" fill="#fff" stroke="#000" stroke-width="1.3"/>
+<text x="235.5" y="977.0" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">ResultadoConsulta</text>
+<text x="235.5" y="992.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#000">{private, static} — aninhada em TelaResultado</text>
+<line x1="100.5" y1="995.0" x2="370.5" y2="995.0" stroke="#000" stroke-width="1.3"/>
+<text x="110.5" y="1014.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">~ validos: int</text>
+<text x="110.5" y="1032.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">~ brancos: int</text>
+<text x="110.5" y="1050.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">~ nulos: int</text>
+<text x="110.5" y="1068.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">~ votosCandidatos: Map&lt;String, Integer&gt;</text>
+<line x1="100.5" y1="1079.0" x2="370.5" y2="1079.0" stroke="#000" stroke-width="1.3"/>
+<rect x="1278.0" y="330.0" width="428" height="248" fill="#fff" stroke="#000" stroke-width="1.3"/>
+<text x="1492.0" y="353.0" font-size="14" font-weight="bold" font-style="italic" text-anchor="middle" fill="#000">Candidato</text>
+<line x1="1278.0" y1="356.0" x2="1706.0" y2="356.0" stroke="#000" stroke-width="1.3"/>
+<text x="1288.0" y="375.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- nome: String</text>
+<text x="1288.0" y="393.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- numero: String</text>
+<text x="1288.0" y="411.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- partido: String</text>
+<text x="1288.0" y="429.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- foto: String</text>
+<line x1="1278.0" y1="440.0" x2="1706.0" y2="440.0" stroke="#000" stroke-width="1.3"/>
+<text x="1288.0" y="459.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">+ Candidato(nome: String, numero: String, partido: String, foto: String)</text>
+<text x="1288.0" y="477.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">+ getNome(): String</text>
+<text x="1288.0" y="495.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">+ getNumero(): String</text>
+<text x="1288.0" y="513.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">+ getPartido(): String</text>
+<text x="1288.0" y="531.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">+ getFoto(): String</text>
+<text x="1288.0" y="549.0" font-size="13" font-weight="normal" font-style="italic" text-anchor="start" fill="#000">+ getCargo(): String {abstract}</text>
+<text x="1288.0" y="567.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">+ exibirDados(): String</text>
+<rect x="1068.0" y="648.0" width="398" height="176" fill="#fff" stroke="#000" stroke-width="1.3"/>
+<text x="1267.0" y="671.0" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">DeputadoFederal</text>
+<line x1="1068.0" y1="674.0" x2="1466.0" y2="674.0" stroke="#000" stroke-width="1.3"/>
+<text x="1078.0" y="693.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- estado: String</text>
+<line x1="1068.0" y1="704.0" x2="1466.0" y2="704.0" stroke="#000" stroke-width="1.3"/>
+<text x="1078.0" y="723.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">+ DeputadoFederal(nome: String, numero: String, partido: String,</text>
+<text x="1096.0" y="741.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">foto: String, estado: String)</text>
+<text x="1078.0" y="759.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">+ getEstado(): String</text>
+<text x="1078.0" y="777.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">+ setEstado(estado: String): void</text>
+<text x="1078.0" y="795.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">+ getCargo(): String</text>
+<text x="1078.0" y="813.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">+ exibirDados(): String</text>
+<rect x="1556.0" y="648.0" width="360" height="176" fill="#fff" stroke="#000" stroke-width="1.3"/>
+<text x="1736.0" y="671.0" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">Presidente</text>
+<line x1="1556.0" y1="674.0" x2="1916.0" y2="674.0" stroke="#000" stroke-width="1.3"/>
+<text x="1566.0" y="693.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- planoGoverno: String</text>
+<line x1="1556.0" y1="704.0" x2="1916.0" y2="704.0" stroke="#000" stroke-width="1.3"/>
+<text x="1566.0" y="723.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">+ Presidente(nome: String, numero: String, partido: String,</text>
+<text x="1584.0" y="741.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">foto: String, planoGoverno: String)</text>
+<text x="1566.0" y="759.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">+ getPlanoGoverno(): String</text>
+<text x="1566.0" y="777.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">+ setPlanoGoverno(planoGoverno: String): void</text>
+<text x="1566.0" y="795.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">+ getCargo(): String</text>
+<text x="1566.0" y="813.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">+ exibirDados(): String</text>
+<rect x="1500.0" y="924.0" width="381" height="248" fill="#fff" stroke="#000" stroke-width="1.3"/>
+<text x="1690.5" y="947.0" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">Voto</text>
+<line x1="1500.0" y1="950.0" x2="1881.0" y2="950.0" stroke="#000" stroke-width="1.3"/>
+<text x="1510.0" y="969.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- id: String</text>
+<text x="1510.0" y="987.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- cargo: String</text>
+<text x="1510.0" y="1005.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- numeroCandidato: String</text>
+<text x="1510.0" y="1023.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- tipo: TipoVoto</text>
+<text x="1510.0" y="1041.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- dataHora: LocalDateTime</text>
+<line x1="1500.0" y1="1052.0" x2="1881.0" y2="1052.0" stroke="#000" stroke-width="1.3"/>
+<text x="1510.0" y="1071.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">+ Voto(cargo: String, numeroCandidato: String, tipo: TipoVoto)</text>
+<text x="1510.0" y="1089.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">+ getId(): String</text>
+<text x="1510.0" y="1107.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">+ getCargo(): String</text>
+<text x="1510.0" y="1125.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">+ getNumeroCandidato(): String</text>
+<text x="1510.0" y="1143.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">+ getTipo(): TipoVoto</text>
+<text x="1510.0" y="1161.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">+ getDataHora(): LocalDateTime</text>
+<rect x="1068.0" y="924.0" width="242" height="302" fill="#fff" stroke="#000" stroke-width="1.3"/>
+<text x="1189.0" y="947.0" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">Votacao</text>
+<line x1="1068.0" y1="950.0" x2="1310.0" y2="950.0" stroke="#000" stroke-width="1.3"/>
+<text x="1078.0" y="969.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- id: String</text>
+<text x="1078.0" y="987.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- dataHoraInicio: LocalDateTime</text>
+<text x="1078.0" y="1005.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- dataHoraFim: LocalDateTime</text>
+<text x="1078.0" y="1023.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- status: String</text>
+<text x="1078.0" y="1041.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- votos: List&lt;Voto&gt;</text>
+<line x1="1068.0" y1="1052.0" x2="1310.0" y2="1052.0" stroke="#000" stroke-width="1.3"/>
+<text x="1078.0" y="1071.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">+ Votacao()</text>
+<text x="1078.0" y="1089.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">+ iniciarVotacao(): void</text>
+<text x="1078.0" y="1107.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">+ registrarVoto(voto: Voto): void</text>
+<text x="1078.0" y="1125.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">+ finalizarVotacao(): void</text>
+<text x="1078.0" y="1143.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">+ getId(): String</text>
+<text x="1078.0" y="1161.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">+ getStatus(): String</text>
+<text x="1078.0" y="1179.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">+ getDataHoraInicio(): LocalDateTime</text>
+<text x="1078.0" y="1197.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">+ getDataHoraFim(): LocalDateTime</text>
+<text x="1078.0" y="1215.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">+ getVotos(cargo: String): List&lt;Voto&gt;</text>
+<rect x="2086.0" y="660.0" width="418" height="158" fill="#fff" stroke="#000" stroke-width="1.3"/>
+<text x="2295.0" y="683.0" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">FirebaseService</text>
+<line x1="2086.0" y1="686.0" x2="2504.0" y2="686.0" stroke="#000" stroke-width="1.3"/>
+<text x="2096.0" y="705.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000" text-decoration="underline">- db: Firestore {static}</text>
+<line x1="2086.0" y1="716.0" x2="2504.0" y2="716.0" stroke="#000" stroke-width="1.3"/>
+<text x="2096.0" y="735.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000" text-decoration="underline">+ conectar(): void {static}</text>
+<text x="2096.0" y="753.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000" text-decoration="underline">+ getDb(): Firestore {static}</text>
+<text x="2096.0" y="771.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000" text-decoration="underline">+ salvarVoto(voto: Voto): void {static}</text>
+<text x="2096.0" y="789.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000" text-decoration="underline">+ buscarCandidato(numero: String, cargo: String): Candidato {static}</text>
+<text x="2096.0" y="807.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000" text-decoration="underline">+ salvarVotacao(votacao: Votacao): void {static}</text>
+<rect x="1137.0" y="1316.0" width="104" height="107" fill="#fff" stroke="#000" stroke-width="1.3"/>
+<text x="1189.0" y="1335.0" font-size="12" font-weight="normal" font-style="normal" text-anchor="middle" fill="#000">«enumeration»</text>
+<text x="1189.0" y="1352.0" font-size="14" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">TipoVoto</text>
+<line x1="1137.0" y1="1357.0" x2="1241.0" y2="1357.0" stroke="#000" stroke-width="1.3"/>
+<text x="1147.0" y="1376.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">VALIDO</text>
+<text x="1147.0" y="1394.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">BRANCO</text>
+<text x="1147.0" y="1412.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">NULO</text>
+</svg>

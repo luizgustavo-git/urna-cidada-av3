@@ -1,0 +1,10 @@
+Sons personalizados (opcional). Coloque arquivos .wav com estes nomes:
+
+  tecla.wav      - ao apertar um número
+  candidato.wav  - quando a foto e o nome do candidato aparecem
+  confirma.wav   - ao confirmar o primeiro cargo
+  fim.wav        - som de FIM da votação
+  erro.wav       - número inexistente / ação inválida
+
+Se o arquivo não existir, a urna usa o som sintetizado pelo próprio programa.
+Apenas .wav (PCM). Para converter MP3 em WAV use, por exemplo, o Audacity.

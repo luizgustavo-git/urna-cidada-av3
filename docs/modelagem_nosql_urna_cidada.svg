@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1730" height="1177" viewBox="0 0 1730 1177" font-family="Arial, Liberation Sans, Helvetica, sans-serif">
+<rect width="1730" height="1177" fill="#fff"/>
+<text x="865.0" y="48.0" font-size="26" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">MODELAGEM DO BANCO DE DADOS NoSQL — URNA CIDADÃ</text>
+<text x="865.0" y="76.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#000">Simulação Educativa do Voto Eletrônico e Combate à Desinformação em Ano Eleitoral · UNIJORGE · Ciência da Computação · Programação Orientada a Objetos</text>
+<polyline points="865.0,222.0 865.0,282.0" fill="none" stroke="#000" stroke-width="1.5"/>
+<polyline points="258.0,282.0 1469.0,282.0" fill="none" stroke="#000" stroke-width="1.5"/>
+<polyline points="258.0,282.0 258.0,330.0" fill="none" stroke="#000" stroke-width="1.5"/>
+<polyline points="977.0,282.0 977.0,330.0" fill="none" stroke="#000" stroke-width="1.5"/>
+<polyline points="1469.0,282.0 1469.0,330.0" fill="none" stroke="#000" stroke-width="1.5"/>
+<circle cx="865.0" cy="282.0" r="3.5" fill="#000"/>
+<rect x="645.0" y="118.0" width="440.0" height="104.0" rx="10" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="865.0" y="146.0" font-size="14" font-weight="normal" font-style="normal" text-anchor="middle" fill="#000">«banco de dados NoSQL»</text>
+<text x="865.0" y="174.0" font-size="22" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">Firebase Cloud Firestore</text>
+<text x="865.0" y="200.0" font-size="14" font-weight="normal" font-style="italic" text-anchor="middle" fill="#000">orientado a documentos · 3 coleções</text>
+<rect x="90.0" y="330.0" width="336.0" height="394.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.6"/>
+<text x="258.0" y="352.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#000">«coleção»</text>
+<text x="258.0" y="374.0" font-size="20" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">candidatos</text>
+<text x="258.0" y="390.0" font-size="13" font-weight="normal" font-style="italic" text-anchor="middle" fill="#000">candidatos / {Document ID}</text>
+<line x1="90" y1="393.5" x2="426" y2="393.5" stroke="#000" stroke-width="1.6"/>
+<rect x="106.0" y="400.0" width="304.0" height="308.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="258.0" y="420.0" font-size="15" font-weight="normal" font-style="italic" text-anchor="middle" fill="#000">documento</text>
+<line x1="106" y1="430.0" x2="410" y2="430.0" stroke="#000" stroke-width="1.2"/>
+<rect x="114.0" y="437.0" width="288.0" height="26.0" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="124.0" y="456.0" font-size="15" font-weight="bold" font-style="normal" text-anchor="start" fill="#000">Document ID</text>
+<text x="224.5" y="456.0" font-size="15" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">·  gerado pelo Firestore</text>
+<line x1="106" y1="470.0" x2="410" y2="470.0" stroke="#000" stroke-width="1.2"/>
+<text x="124.0" y="499.0" font-size="15" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">nome : String</text>
+<text x="124.0" y="521.0" font-size="15" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">numero : String</text>
+<text x="140.0" y="539.0" font-size="13" font-weight="normal" font-style="italic" text-anchor="start" fill="#000">{4 dígitos (deputado) · 2 dígitos (presidente)}</text>
+<text x="124.0" y="560.0" font-size="15" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">partido : String</text>
+<text x="124.0" y="582.0" font-size="15" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">foto : String</text>
+<text x="124.0" y="604.0" font-size="15" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">cargo : String</text>
+<text x="140.0" y="622.0" font-size="13" font-weight="normal" font-style="italic" text-anchor="start" fill="#000">{DEPUTADO_FEDERAL | PRESIDENTE}</text>
+<text x="124.0" y="643.0" font-size="15" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">estado : String</text>
+<text x="140.0" y="661.0" font-size="13" font-weight="normal" font-style="italic" text-anchor="start" fill="#000">{específico de deputado federal}</text>
+<text x="124.0" y="682.0" font-size="15" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">planoGoverno : String</text>
+<text x="140.0" y="700.0" font-size="13" font-weight="normal" font-style="italic" text-anchor="start" fill="#000">{específico de presidente}</text>
+<rect x="806.0" y="330.0" width="342.0" height="394.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.6"/>
+<text x="977.0" y="352.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#000">«coleção»</text>
+<text x="977.0" y="374.0" font-size="20" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">votos</text>
+<text x="977.0" y="390.0" font-size="13" font-weight="normal" font-style="italic" text-anchor="middle" fill="#000">votos / {UUID}</text>
+<line x1="806" y1="393.5" x2="1148" y2="393.5" stroke="#000" stroke-width="1.6"/>
+<rect x="822.0" y="400.0" width="310.0" height="308.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="977.0" y="420.0" font-size="15" font-weight="normal" font-style="italic" text-anchor="middle" fill="#000">documento</text>
+<line x1="822" y1="430.0" x2="1132" y2="430.0" stroke="#000" stroke-width="1.2"/>
+<rect x="830.0" y="437.0" width="294.0" height="26.0" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="840.0" y="456.0" font-size="15" font-weight="bold" font-style="normal" text-anchor="start" fill="#000">Document ID</text>
+<text x="940.5" y="456.0" font-size="15" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">·  UUID gerado pelo Java</text>
+<line x1="822" y1="470.0" x2="1132" y2="470.0" stroke="#000" stroke-width="1.2"/>
+<text x="840.0" y="499.0" font-size="15" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">cargo : String</text>
+<text x="840.0" y="521.0" font-size="15" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">numeroCandidato : String</text>
+<text x="856.0" y="539.0" font-size="13" font-weight="normal" font-style="italic" text-anchor="start" fill="#000">{vazio nos votos em branco}</text>
+<text x="840.0" y="560.0" font-size="15" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">tipo : String</text>
+<text x="856.0" y="578.0" font-size="13" font-weight="normal" font-style="italic" text-anchor="start" fill="#000">{VALIDO | BRANCO | NULO}</text>
+<text x="840.0" y="599.0" font-size="15" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">dataHora : String</text>
+<text x="856.0" y="617.0" font-size="13" font-weight="normal" font-style="italic" text-anchor="start" fill="#000">{LocalDateTime convertido para String}</text>
+<rect x="1298.0" y="330.0" width="342.0" height="394.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.6"/>
+<text x="1469.0" y="352.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#000">«coleção»</text>
+<text x="1469.0" y="374.0" font-size="20" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">votacoes</text>
+<text x="1469.0" y="390.0" font-size="13" font-weight="normal" font-style="italic" text-anchor="middle" fill="#000">votacoes / {UUID}</text>
+<line x1="1298" y1="393.5" x2="1640" y2="393.5" stroke="#000" stroke-width="1.6"/>
+<rect x="1314.0" y="400.0" width="310.0" height="308.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="1469.0" y="420.0" font-size="15" font-weight="normal" font-style="italic" text-anchor="middle" fill="#000">documento</text>
+<line x1="1314" y1="430.0" x2="1624" y2="430.0" stroke="#000" stroke-width="1.2"/>
+<rect x="1322.0" y="437.0" width="294.0" height="26.0" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="1332.0" y="456.0" font-size="15" font-weight="bold" font-style="normal" text-anchor="start" fill="#000">Document ID</text>
+<text x="1432.5" y="456.0" font-size="15" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">·  UUID gerado pelo Java</text>
+<line x1="1314" y1="470.0" x2="1624" y2="470.0" stroke="#000" stroke-width="1.2"/>
+<text x="1332.0" y="499.0" font-size="15" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">status : String</text>
+<text x="1348.0" y="517.0" font-size="13" font-weight="normal" font-style="italic" text-anchor="start" fill="#000">{FINALIZADA na implementação atual}</text>
+<text x="1332.0" y="538.0" font-size="15" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">dataHoraInicio : String</text>
+<text x="1348.0" y="556.0" font-size="13" font-weight="normal" font-style="italic" text-anchor="start" fill="#000">{LocalDateTime convertido para String}</text>
+<text x="1332.0" y="577.0" font-size="15" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">dataHoraFim : String</text>
+<text x="1348.0" y="595.0" font-size="13" font-weight="normal" font-style="italic" text-anchor="start" fill="#000">{LocalDateTime convertido para String}</text>
+<polyline points="426.0,527.0 806.0,527.0" fill="none" stroke="#000" stroke-width="1.5" stroke-dasharray="9,6"/>
+<text x="616.0" y="491.0" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">Correspondência lógica</text>
+<text x="616.0" y="510.0" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">por número e cargo</text>
+<text x="616.0" y="551.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#000">candidatos.numero ↔ votos.numeroCandidato</text>
+<text x="616.0" y="569.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#000">candidatos.cargo ↔ votos.cargo</text>
+<text x="616.0" y="587.0" font-size="13" font-weight="normal" font-style="italic" text-anchor="middle" fill="#000">(somente votos válidos · sem chave estrangeira)</text>
+<polyline points="258.0,724.0 258.0,784.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="3,3"/>
+<path d="M124.8,784.0 H379.2 L391.2,796.0 V878.0 H124.8 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<path d="M379.2,784.0 V796.0 H391.2" fill="none" stroke="#000" stroke-width="1"/>
+<text x="137.8" y="808.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">A busca de candidatos é feita pelos</text>
+<text x="137.8" y="827.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">campos numero e cargo.</text>
+<text x="137.8" y="846.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">O campo estado só se aplica a deputado</text>
+<text x="137.8" y="865.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">federal; planoGoverno só a presidente.</text>
+<polyline points="977.0,724.0 977.0,784.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="3,3"/>
+<path d="M826.4,784.0 H1115.6 L1127.6,796.0 V935.0 H826.4 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<path d="M1115.6,784.0 V796.0 H1127.6" fill="none" stroke="#000" stroke-width="1"/>
+<text x="839.4" y="808.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">numeroCandidato conforme o tipo:</text>
+<text x="839.4" y="827.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">• VALIDO: número do candidato escolhido;</text>
+<text x="839.4" y="846.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">• BRANCO: String vazia ("");</text>
+<text x="839.4" y="865.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">• NULO: número digitado que não corresponde</text>
+<text x="839.4" y="884.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">  a um candidato cadastrado.</text>
+<text x="839.4" y="903.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">Os resultados são consultados pelo</text>
+<text x="839.4" y="922.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">campo cargo.</text>
+<polyline points="1469.0,724.0 1469.0,784.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="3,3"/>
+<path d="M1339.4,784.0 H1586.6 L1598.6,796.0 V878.0 H1339.4 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<path d="M1586.6,784.0 V796.0 H1598.6" fill="none" stroke="#000" stroke-width="1"/>
+<text x="1352.4" y="808.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">A sessão é registrada no Firebase após</text>
+<text x="1352.4" y="827.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">a confirmação dos dois votos.</text>
+<text x="1352.4" y="846.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">As datas são convertidas para String</text>
+<text x="1352.4" y="865.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">antes do armazenamento.</text>
+<path d="M1306.2,908.0 H1619.8 L1631.8,920.0 V1021.0 H1306.2 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+<path d="M1619.8,908.0 V920.0 H1631.8" fill="none" stroke="#000" stroke-width="1"/>
+<text x="1319.2" y="932.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">Não há referência direta entre votacoes e votos.</text>
+<text x="1319.2" y="951.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">O vínculo entre uma sessão e seus dois votos</text>
+<text x="1319.2" y="970.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">(um para deputado federal e outro para presidente)</text>
+<text x="1319.2" y="989.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">é controlado pela classe Votacao no Java e</text>
+<text x="1319.2" y="1008.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">não é persistido no banco de dados.</text>
+<text x="90.0" y="1061.0" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#000">Legenda:</text>
+<text x="90.0" y="1080.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">Document ID — identificador do documento (não é armazenado como campo).</text>
+<text x="90.0" y="1099.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">{ … } — valores possíveis ou regra de armazenamento do campo.</text>
+<text x="90.0" y="1118.0" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">- - - — correspondência lógica feita pela aplicação (não é chave estrangeira).</text>
+</svg>
